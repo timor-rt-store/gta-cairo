@@ -3,12 +3,12 @@
 # parts: torso head armUL armUR armLL armLR legUL legUR legLL legLR extra
 # rest torso 0.000 0.900 0.000
 # rest head 0.000 1.430 0.000
-# rest armUL -0.345 1.350 0.000
-# rest armLL -0.345 1.070 0.000
+# rest armUL -0.315 1.350 0.000
+# rest armLL -0.315 1.070 0.000
 # rest legUL -0.145 0.880 0.000
 # rest legLL -0.145 0.460 0.000
-# rest armUR 0.345 1.350 0.000
-# rest armLR 0.345 1.070 0.000
+# rest armUR 0.315 1.350 0.000
+# rest armLR 0.315 1.070 0.000
 # rest legUR 0.145 0.880 0.000
 # rest legLR 0.145 0.460 0.000
 v 0.2550 0.1200 0.0000 0.310 0.530 0.270
