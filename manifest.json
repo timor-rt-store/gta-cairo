@@ -1,0 +1,5 @@
+{
+  "version": 2,
+  "note": "fonts/arabic-34.fnt + .png are required (Arabic text on screen). sounds/ are optional. models/ is empty for now: the city is built in code.",
+  "models": []
+}
