@@ -1,0 +1,5 @@
+{
+ "version": 3,
+ "note": "fonts/arabic-34.fnt + .png are required (Arabic text on screen). sounds/ are optional. textures/<name>_sheet<view>_<row>.png are the cut out character sheets (view 0 front, 1 right, 2 left, 3 back). models/ holds the 3D fallbacks.",
+ "models": []
+}
